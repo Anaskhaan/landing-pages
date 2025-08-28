@@ -1,0 +1,3004 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nexflow Technologies</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico" />
+
+    <link rel="stylesheet" href="style.css" />
+    <!-- Add Font Awesome for icons -->
+    <style>
+      /* Responsive Design for Sections */
+      @media (max-width: 768px) {
+        section {
+          padding: 4rem 1rem;
+        }
+
+        .badge-container {
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+
+        .hero-container {
+          grid-template-columns: 1fr;
+          gap: 2rem;
+        }
+
+        .hero-form {
+          padding: 1.5rem;
+        }
+
+        .marquee-content {
+          gap: 2rem;
+        }
+
+        .step-number {
+          width: 3rem;
+          height: 3rem;
+          font-size: 1.25rem;
+        }
+      }
+
+      @media (max-width: 480px) {
+        section {
+          padding: 3rem 1rem;
+        }
+
+        .badge-container {
+          gap: 10px;
+        }
+
+        .hero-content h1 {
+          font-size: 2rem;
+        }
+
+        .hero-content p {
+          font-size: 1rem;
+        }
+
+        .hero-form {
+          padding: 1rem;
+        }
+
+        .step-number {
+          width: 2.5rem;
+          height: 2.5rem;
+          font-size: 1rem;
+        }
+      }
+    </style>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <!-- Modern Typography -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* Existing styles */
+      /* ... existing code ... */
+
+      /* Badge Styles */
+      .badge {
+        display: flex;
+        align-items: center;
+        padding: 12px 16px;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.2s ease;
+        background: white;
+      }
+
+      .badge:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      }
+
+      .badge-logo {
+        display: flex;
+        align-items: center;
+        margin-right: 12px;
+      }
+
+      .badge-rating {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .badge-title {
+        font-size: 14px;
+        font-weight: 600;
+        margin-bottom: 4px;
+      }
+
+      .stars {
+        display: flex;
+      }
+
+      .star {
+        width: 16px;
+        height: 16px;
+        margin-right: 2px;
+      }
+
+      /* Google Badge */
+      .google-badge {
+        border-left: 4px solid #4285f4;
+      }
+
+      .google-logo {
+        display: flex;
+        align-items: center;
+      }
+
+      .google-check {
+        background-color: #4285f4;
+        border-radius: 50%;
+        width: 24px;
+        height: 24px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 8px;
+      }
+
+      .google-star {
+        color: #ffc107;
+      }
+
+      /* Trustpilot Badge */
+      .trustpilot-badge {
+        border-left: 4px solid #00b67a;
+      }
+
+      .trustpilot-logo {
+        color: #00b67a;
+        font-weight: bold;
+        font-size: 18px;
+        display: flex;
+        align-items: center;
+      }
+
+      .trustpilot-star {
+        color: #00b67a;
+      }
+
+      .badge-container {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+      }
+
+      @media (max-width: 768px) {
+        .badge-container {
+          justify-content: center;
+        }
+      }
+    </style>
+  </head>
+  <body
+    style="
+      margin: 0;
+      padding: 0;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: #fafafa;
+      color: #0f172a;
+      line-height: 1.5;
+      overflow-x: hidden;
+    "
+  >
+    <!-- Modern Header with Blur Effect -->
+    <header
+      style="
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 1000;
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+      "
+    >
+      <div
+        style="
+          max-width: 1280px;
+          margin: 0 auto;
+          padding: 0.5rem 2rem;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+        "
+      >
+        <img src="img/logo.png" alt="Nexflow Logo" style="height: 2.5rem" />
+      </div>
+    </header>
+
+    <!-- Hero Section with Modern Layout -->
+    <section
+      style="
+        min-height: 100vh;
+        padding: 8rem 2rem 4rem;
+        background: linear-gradient(
+          135deg,
+          rgba(61, 166, 155, 0.1),
+          rgba(62, 78, 89, 0.1)
+        );
+        position: relative;
+        overflow: hidden;
+      "
+    >
+      <!-- Background Elements -->
+      <div
+        style="
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          background-image: radial-gradient(
+              circle at 20% 150%,
+              rgba(61, 166, 155, 0.1) 0%,
+              transparent 50%
+            ),
+            radial-gradient(
+              circle at 80% -50%,
+              rgba(62, 78, 89, 0.15) 0%,
+              transparent 50%
+            );
+          z-index: 0;
+        "
+      ></div>
+
+      <div
+        class="hero-container"
+        style="
+          max-width: 1280px;
+          margin: 0 auto;
+          position: relative;
+          z-index: 1;
+          display: grid;
+          grid-template-columns: 1.2fr 1fr;
+          gap: 4rem;
+          align-items: center;
+        "
+      >
+        <!-- Hero Content -->
+        <div class="hero-content">
+          <h1
+            style="
+              font-size: clamp(2.5rem, 5vw, 4rem);
+              line-height: 1.1;
+              margin-bottom: clamp(1.5rem, 3vw, 2rem);
+              font-weight: 700;
+            "
+          >
+            <span
+              style="
+                background: linear-gradient(135deg, #3da69b, #3e4e59);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                display: block;
+              "
+              >Future-focused,</span
+            >
+            outcome-driven.
+          </h1>
+          <p
+            style="
+              font-size: clamp(1rem, 2vw, 1.25rem);
+              color: #64748b;
+              margin-bottom: clamp(2rem, 4vw, 3rem);
+              max-width: 600px;
+            "
+          >
+            Your Full-Funnel Growth Partner — From Clicks to Clients. We design
+            and execute paid marketing strategies that fuel predictable growth.
+          </p>
+          <div class="badge-container">
+            <!-- Google Customer Reviews Badge -->
+            <div class="badge google-badge">
+              <div class="badge-logo">
+                <div class="google-logo">
+                  <div class="google-check">
+                    <svg
+                      width="16"
+                      height="16"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M9 16.17L4.83 12L3.41 13.41L9 19L21 7L19.59 5.59L9 16.17Z"
+                        fill="white"
+                      />
+                    </svg>
+                  </div>
+                  <svg
+                    width="80"
+                    height="24"
+                    viewBox="0 0 272 92"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <!-- G -->
+                    <path
+                      d="M43.77 47.74C43.77 45.24 43.51 42.87 43.05 40.62H22.5V50.12H34.56C33.96 53.25 32.31 55.87 29.82 57.62V63.37H36.96C41.01 59.62 43.77 54.24 43.77 47.74Z"
+                      fill="#4285F4"
+                    />
+                    <path
+                      d="M22.5 68.75C28.38 68.75 33.3 66.62 36.96 63.37L29.82 57.62C27.84 58.99 25.38 59.75 22.5 59.75C16.62 59.75 11.61 55.75 9.75 50.37H2.4V56.25C6.03 63.75 13.65 68.75 22.5 68.75Z"
+                      fill="#34A853"
+                    />
+                    <path
+                      d="M9.75 50.37C9.27 48.62 8.97 46.74 8.97 44.75C8.97 42.76 9.27 40.88 9.75 39.13V33.25H2.4C0.87 36.76 0 40.62 0 44.75C0 48.88 0.87 52.74 2.4 56.25L9.75 50.37Z"
+                      fill="#FBBC05"
+                    />
+                    <path
+                      d="M22.5 29.75C25.83 29.75 28.77 30.88 31.11 33.13L37.47 26.75C33.3 22.87 28.38 20.75 22.5 20.75C13.65 20.75 6.03 25.75 2.4 33.25L9.75 39.13C11.61 33.75 16.62 29.75 22.5 29.75Z"
+                      fill="#EA4335"
+                    />
+                    <!-- oogle -->
+                    <path
+                      d="M115.75 47.18C115.75 59.32 105.89 68.79 93.98 68.79C82.07 68.79 72.21 59.32 72.21 47.18C72.21 34.91 82.07 25.57 93.98 25.57C105.89 25.57 115.75 34.91 115.75 47.18ZM105.89 47.18C105.89 40.04 100.36 35.04 93.98 35.04C87.6 35.04 82.07 40.04 82.07 47.18C82.07 54.2 87.6 59.32 93.98 59.32C100.36 59.32 105.89 54.2 105.89 47.18Z"
+                      fill="#EA4335"
+                    />
+                    <path
+                      d="M163.37 47.18C163.37 59.32 153.51 68.79 141.6 68.79C129.69 68.79 119.83 59.32 119.83 47.18C119.83 34.91 129.69 25.57 141.6 25.57C153.51 25.57 163.37 34.91 163.37 47.18ZM153.51 47.18C153.51 40.04 147.98 35.04 141.6 35.04C135.22 35.04 129.69 40.04 129.69 47.18C129.69 54.2 135.22 59.32 141.6 59.32C147.98 59.32 153.51 54.2 153.51 47.18Z"
+                      fill="#FBBC05"
+                    />
+                    <path
+                      d="M209.15 27.07V66.05C209.15 80.81 199.42 88.33 187.76 88.33C176.65 88.33 169.35 80.3 166.85 73.92L175.64 70.29C177.1 74.3 181.13 78.82 187.76 78.82C195.63 78.82 200.32 74.17 200.32 64.92V61.92H199.92C197.75 64.42 193.59 66.55 188.03 66.55C177.1 66.55 167.24 56.82 167.24 47.3C167.24 37.66 177.1 27.8 188.03 27.8C193.59 27.8 197.75 29.93 199.92 32.31H200.32V27.07H209.15ZM200.72 47.3C200.72 40.16 195.5 35.04 189.12 35.04C182.61 35.04 177 40.16 177 47.3C177 54.32 182.61 59.32 189.12 59.32C195.5 59.32 200.72 54.32 200.72 47.3Z"
+                      fill="#4285F4"
+                    />
+                    <path d="M225 8.12V67.55H215.54V8.12H225Z" fill="#34A853" />
+                    <path
+                      d="M260.48 53.95L268.21 59.2C265.71 62.83 259.47 68.79 249.5 68.79C237.18 68.79 227.86 59.07 227.86 47.18C227.86 34.66 237.31 25.57 248.56 25.57C259.87 25.57 265.71 34.79 267.54 39.91L268.47 42.16L238.91 54.7C241.28 58.95 244.91 61.05 249.5 61.05C254.09 61.05 257.58 58.32 260.48 53.95ZM237.18 47.43L256.85 39.16C255.65 36.16 252.4 34.16 248.56 34.16C243.47 34.16 237.05 38.91 237.18 47.43Z"
+                      fill="#EA4335"
+                    />
+                  </svg>
+                </div>
+              </div>
+              <div class="badge-rating">
+                <div class="badge-title">Customer Reviews</div>
+                <div class="stars">
+                  <div class="star google-star">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </div>
+                  <div class="star google-star">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </div>
+                  <div class="star google-star">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </div>
+                  <div class="star google-star">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </div>
+                  <div class="star google-star">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Trustpilot Badge -->
+            <div class="badge trustpilot-badge">
+              <div class="badge-logo">
+                <div class="trustpilot-logo">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"
+                      fill="currentColor"
+                    />
+                  </svg>
+                  <span style="margin-left: 4px">Trustpilot</span>
+                </div>
+              </div>
+              <div class="badge-rating">
+                <div class="badge-title">Excellent</div>
+                <div class="stars">
+                  <div class="star trustpilot-star">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </div>
+                  <div class="star trustpilot-star">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </div>
+                  <div class="star trustpilot-star">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </div>
+                  <div class="star trustpilot-star">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </div>
+                  <div class="star trustpilot-star">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path
+                        d="M12 17.27L18.18 21L16.54 13.97L22 9.24L14.81 8.63L12 2L9.19 8.63L2 9.24L7.46 13.97L5.82 21L12 17.27Z"
+                        fill="currentColor"
+                      />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Form -->
+        <div
+          class="hero-form"
+          style="
+            background: white;
+            padding: clamp(1.5rem, 4vw, 3rem);
+            border-radius: 24px;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+            width: 100%;
+          "
+        >
+          <div
+            style="
+              position: absolute;
+              top: 0;
+              left: 0;
+              right: 0;
+              height: 6px;
+              background: linear-gradient(90deg, #3da69b, #3e4e59);
+            "
+          ></div>
+
+          <h2
+            style="
+              font-size: clamp(1.5rem, 3vw, 2rem);
+              margin-bottom: clamp(1.5rem, 3vw, 2rem);
+              background: linear-gradient(135deg, #3da69b, #3e4e59);
+              -webkit-background-clip: text;
+              -webkit-text-fill-color: transparent;
+            "
+          >
+            Start Your Growth Journey
+          </h2>
+
+          <form
+            id="contactForm"
+            style="display: flex; flex-direction: column; gap: 1.5rem"
+          >
+            <div style="display: grid; gap: 1rem">
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Name"
+                required
+                minlength="2"
+                maxlength="50"
+                pattern="[A-Za-z\s]+"
+                title="Please enter a valid name (letters and spaces only)"
+                style="
+                  width: 100%;
+                  padding: 1rem 1.25rem;
+                  border: 1.5px solid #e2e8f0;
+                  border-radius: 12px;
+                  font-size: 1rem;
+                  transition: all 0.3s ease;
+                  background: #f8fafc;
+                "
+                oninvalid="this.setCustomValidity('Please enter your name (letters and spaces only)')"
+                oninput="this.setCustomValidity('')"
+              />
+              <input
+                type="url"
+                id="website"
+                name="website"
+                placeholder="Website URL (e.g., https://example.com)"
+                required
+                pattern="https?:\/\/(www\.)?[-a-zA-Z0-9@:%._\+~#=]{1,256}\.[a-zA-Z0-9()]{1,6}\b([-a-zA-Z0-9()@:%_\+.~#?&//=]*)"
+                title="Please enter a valid website URL starting with http:// or https://"
+                style="
+                  width: 100%;
+                  padding: 1rem 1.25rem;
+                  border: 1.5px solid #e2e8f0;
+                  border-radius: 12px;
+                  font-size: 1rem;
+                  transition: all 0.3s ease;
+                  background: #f8fafc;
+                "
+                oninvalid="this.setCustomValidity('Please enter a valid website URL (e.g., https://example.com)')"
+                oninput="this.setCustomValidity('')"
+              />
+              <div
+                class="form-row"
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem"
+              >
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Email"
+                  required
+                  pattern="[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"
+                  title="Please enter a valid email address"
+                  style="
+                    width: 100%;
+                    padding: 1rem 1.25rem;
+                    border: 1.5px solid #e2e8f0;
+                    border-radius: 12px;
+                    font-size: 1rem;
+                    transition: all 0.3s ease;
+                    background: #f8fafc;
+                  "
+                  oninvalid="this.setCustomValidity('Please enter a valid email address')"
+                  oninput="this.setCustomValidity('')"
+                />
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="Phone"
+                  required
+                  pattern="[0-9+\-\s()]+"
+                  title="Please enter a valid phone number"
+                  style="
+                    width: 100%;
+                    padding: 1rem 1.25rem;
+                    border: 1.5px solid #e2e8f0;
+                    border-radius: 12px;
+                    font-size: 1rem;
+                    transition: all 0.3s ease;
+                    background: #f8fafc;
+                  "
+                />
+              </div>
+            </div>
+            <button
+              type="submit"
+              id="submitBtn"
+              style="
+                background: linear-gradient(135deg, #3da69b, #3e4e59);
+                color: white;
+                border: none;
+                padding: 1rem;
+                border-radius: 12px;
+                font-size: 1.125rem;
+                font-weight: 600;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                box-shadow: 0 4px 15px rgba(61, 166, 155, 0.2);
+                width: 100%;
+                position: relative;
+              "
+            >
+              <span>Book Consultation</span>
+              <div
+                id="submitSpinner"
+                style="
+                  display: none;
+                  position: absolute;
+                  right: 1rem;
+                  top: 50%;
+                  transform: translateY(-50%);
+                  width: 20px;
+                  height: 20px;
+                  border: 2px solid rgba(255, 255, 255, 0.3);
+                  border-radius: 50%;
+                  border-top-color: white;
+                  animation: spin 1s linear infinite;
+                "
+              ></div>
+            </button>
+          </form>
+
+          <!-- Success Message (Hidden by default) -->
+          <div
+            id="successMessage"
+            style="
+              display: none;
+              background: rgba(61, 166, 155, 0.1);
+              color: #3da69b;
+              padding: 1rem;
+              border-radius: 12px;
+              margin-top: 1rem;
+              text-align: center;
+              font-weight: 500;
+            "
+          >
+            Thank you! We'll be in touch soon.
+          </div>
+
+          <!-- Error Message (Hidden by default) -->
+          <div
+            id="errorMessage"
+            style="
+              display: none;
+              background: rgba(220, 38, 38, 0.1);
+              color: #dc2626;
+              padding: 1rem;
+              border-radius: 12px;
+              margin-top: 1rem;
+              text-align: center;
+              font-weight: 500;
+            "
+          >
+            Oops! Something went wrong. Please try again.
+          </div>
+
+          <!-- EmailJS Integration -->
+          <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+          <script>
+            (function () {
+              // Initialize EmailJS with your public key
+              emailjs.init("MQ-IKP8u4kmCwRy1j");
+
+              // Form submission handler
+              document
+                .getElementById("contactForm")
+                .addEventListener("submit", function (event) {
+                  event.preventDefault();
+
+                  // Show spinner
+                  const submitBtn = document.getElementById("submitBtn");
+                  const submitSpinner =
+                    document.getElementById("submitSpinner");
+                  const successMessage =
+                    document.getElementById("successMessage");
+                  const errorMessage = document.getElementById("errorMessage");
+
+                  submitBtn.disabled = true;
+                  submitSpinner.style.display = "block";
+                  successMessage.style.display = "none";
+                  errorMessage.style.display = "none";
+
+                  // Prepare the template parameters
+                  const templateParams = {
+                    from_name: this.name.value,
+                    website_url: this.website.value,
+                    from_email: this.email.value,
+                    phone_number: this.phone.value,
+                    to_name: "Nexflow Team"
+                  };
+
+                  // Send the email using EmailJS
+                  emailjs
+                    .send("service_cpa8j6n", "template_h54ispa", templateParams)
+                    .then(
+                      function () {
+                        // Show success message
+                        successMessage.style.display = "block";
+                        // Reset form
+                        document.getElementById("contactForm").reset();
+                      },
+                      function (error) {
+                        // Show error message
+                        console.error("EmailJS error:", error);
+                        errorMessage.style.display = "block";
+                      }
+                    )
+                    .finally(function () {
+                      // Hide spinner and re-enable button
+                      submitBtn.disabled = false;
+                      submitSpinner.style.display = "none";
+                    });
+                });
+            })();
+          </script>
+
+          <!-- Slider JavaScript -->
+          <script>
+            // Make moveSlide function globally accessible
+            window.moveSlide = function(direction) {
+              const slides = document.querySelectorAll(".slide");
+              const totalSlides = slides.length;
+              
+              // Update currentSlide
+              currentSlide = (currentSlide + direction + totalSlides) % totalSlides;
+              
+              // Get slider container and calculate slide width
+              const slidesContainer = document.querySelector(".slides");
+              const slideWidth = slidesContainer.parentElement.offsetWidth;
+              
+              // Apply the transform
+              slidesContainer.style.transform = `translateX(-${currentSlide * slideWidth}px)`;
+              
+              // Update dots if they exist
+              updateDots();
+            };
+
+            document.addEventListener("DOMContentLoaded", function() {
+              let currentSlide = 0;
+              const slides = document.querySelectorAll(".slide");
+              const totalSlides = slides.length;
+              let autoPlayInterval;
+              let touchStartX = 0;
+              let touchEndX = 0;
+
+              // Initialize slider
+              function initSlider() {
+                updateSlider();
+                startAutoPlay();
+                setupTouchEvents();
+                setupButtonEvents();
+                setupDotsNavigation();
+              }
+
+              // Update slider position
+              function updateSlider() {
+                const slidesContainer = document.querySelector(".slides");
+                if (!slidesContainer) return;
+
+                const slideWidth = slidesContainer.parentElement.offsetWidth;
+                slidesContainer.style.transform = `translateX(-${currentSlide * slideWidth}px)`;
+                
+                // Update dots
+                updateDots();
+              }
+
+              // Setup dots navigation
+              function setupDotsNavigation() {
+                const dotsContainer = document.createElement('div');
+                dotsContainer.className = 'dots-nav';
+                dotsContainer.style.cssText = `
+                  position: absolute;
+                  bottom: 20px;
+                  left: 50%;
+                  transform: translateX(-50%);
+                  display: flex;
+                  gap: 8px;
+                  padding: 10px;
+                  background: rgba(0, 0, 0, 0.3);
+                  border-radius: 20px;
+                  z-index: 10;
+                `;
+
+                for (let i = 0; i < totalSlides; i++) {
+                  const dot = document.createElement('button');
+                  dot.className = 'dot';
+                  dot.style.cssText = `
+                    width: 10px;
+                    height: 10px;
+                    border-radius: 50%;
+                    background: ${i === currentSlide ? 'white' : 'rgba(255, 255, 255, 0.5)'};
+                    border: none;
+                    padding: 0;
+                    cursor: pointer;
+                    transition: all 0.3s ease;
+                  `;
+                  dot.addEventListener('click', () => {
+                    currentSlide = i;
+                    updateSlider();
+                  });
+                  dotsContainer.appendChild(dot);
+                }
+
+                const sliderContainer = document.querySelector('.slider-container');
+                if (sliderContainer) {
+                  sliderContainer.appendChild(dotsContainer);
+                }
+              }
+
+              // Update dots
+              function updateDots() {
+                const dots = document.querySelectorAll('.dot');
+                dots.forEach((dot, index) => {
+                  dot.style.background = index === currentSlide ? 'white' : 'rgba(255, 255, 255, 0.5)';
+                });
+              }
+
+              // Auto-play functions
+              function startAutoPlay() {
+                stopAutoPlay();
+                autoPlayInterval = setInterval(() => {
+                  currentSlide = (currentSlide + 1) % totalSlides;
+                  updateSlider();
+                }, 5000);
+              }
+
+              function stopAutoPlay() {
+                if (autoPlayInterval) {
+                  clearInterval(autoPlayInterval);
+                }
+              }
+
+              // Setup button events
+              function setupButtonEvents() {
+                const prevButton = document.querySelector(".slider-container button:first-of-type");
+                const nextButton = document.querySelector(".slider-container button:last-of-type");
+
+                if (prevButton && nextButton) {
+                  prevButton.onclick = () => {
+                    stopAutoPlay();
+                    currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+                    updateSlider();
+                    startAutoPlay();
+                  };
+
+                  nextButton.onclick = () => {
+                    stopAutoPlay();
+                    currentSlide = (currentSlide + 1) % totalSlides;
+                    updateSlider();
+                    startAutoPlay();
+                  };
+                }
+              }
+
+              // Touch events for mobile
+              function setupTouchEvents() {
+                const slider = document.querySelector(".slider-container");
+                if (!slider) return;
+
+                slider.addEventListener("touchstart", (e) => {
+                  touchStartX = e.touches[0].clientX;
+                  stopAutoPlay();
+                }, { passive: true });
+
+                slider.addEventListener("touchmove", (e) => {
+                  touchEndX = e.touches[0].clientX;
+                  const diff = touchStartX - touchEndX;
+                  const slidesContainer = document.querySelector(".slides");
+                  const slideWidth = slider.offsetWidth;
+                  const currentTransform = -currentSlide * slideWidth;
+                  
+                  slidesContainer.style.transform = `translateX(${currentTransform - diff}px)`;
+                }, { passive: true });
+
+                slider.addEventListener("touchend", () => {
+                  const difference = touchStartX - touchEndX;
+                  if (Math.abs(difference) > 50) {
+                    currentSlide = difference > 0 ? 
+                      (currentSlide + 1) % totalSlides : 
+                      (currentSlide - 1 + totalSlides) % totalSlides;
+                  }
+                  updateSlider();
+                  startAutoPlay();
+                });
+
+                // Pause auto-play on hover
+                slider.addEventListener("mouseenter", stopAutoPlay);
+                slider.addEventListener("mouseleave", startAutoPlay);
+              }
+
+              // Handle window resize
+              window.addEventListener("resize", () => {
+                updateSlider();
+              });
+
+              // Initialize slider
+              initSlider();
+            });
+          </script>
+
+          <style>
+            /* Slider specific styles */
+            .slider-container {
+              position: relative;
+              overflow: hidden;
+              background: rgba(255, 255, 255, 0.05);
+              border-radius: 24px;
+              box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1);
+              margin: 0 auto;
+              padding: 0;
+              width: 100%;
+              max-width: 1280px;
+            }
+
+            .slides {
+              display: flex;
+              transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+              height: 100%;
+              width: 100%;
+              margin: 0;
+              padding: 0;
+            }
+
+            .slide {
+              width: 100%;
+              min-width: 100%;
+              height: 100%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding: 2rem;
+              margin: 0;
+              box-sizing: border-box;
+              flex-shrink: 0;
+            }
+
+            .slide img {
+              max-width: 100%;
+              max-height: 100%;
+              width: auto;
+              height: auto;
+              object-fit: contain;
+              border-radius: 8px;
+              box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            }
+
+            /* Navigation button styles */
+            .slider-container button {
+              background: rgba(0, 0, 0, 0.5);
+              backdrop-filter: blur(5px);
+              -webkit-backdrop-filter: blur(5px);
+              border: none;
+              width: 40px;
+              height: 40px;
+              border-radius: 50%;
+              cursor: pointer;
+              transition: all 0.3s ease;
+              z-index: 10;
+              color: white;
+            }
+
+            .slider-container button:hover {
+              background: rgba(0, 0, 0, 0.7);
+              transform: scale(1.1);
+            }
+
+            /* Responsive adjustments */
+            @media (max-width: 768px) {
+              .slider-container {
+                height: 400px;
+                width: 100%;
+              }
+
+              .slide {
+                padding: 1rem;
+              }
+            }
+
+            @media (max-width: 480px) {
+              .slider-container {
+                height: 300px;
+                width: 100%;
+              }
+            }
+          </style>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Indicators with Modern Design -->
+    <section
+      style="
+        background: white;
+        padding: 4rem 2rem;
+        position: relative;
+        overflow: hidden;
+      "
+    >
+      <div style="max-width: 1280px; margin: 0 auto">
+        <div style="text-align: center; margin-bottom: 3rem">
+          <h2
+            style="
+              font-size: 2.5rem;
+              font-weight: 700;
+              margin-bottom: 1rem;
+              background: linear-gradient(135deg, #3da69b, #3e4e59);
+              -webkit-background-clip: text;
+              -webkit-text-fill-color: transparent;
+            "
+          >
+            Trusted By Leading Brands
+          </h2>
+          <p
+            style="
+              font-size: 1.125rem;
+              color: #64748b;
+              max-width: 600px;
+              margin: 0 auto;
+            "
+          >
+            We help ambitious businesses scale with precision across Google,
+            Meta, LinkedIn, and Bing.
+          </p>
+        </div>
+
+        <!-- Logo Marquee -->
+        <div
+          style="
+            background: white;
+            padding: 3rem 0;
+            border-radius: 16px;
+            overflow: hidden;
+            position: relative;
+          "
+        >
+          <div class="marquee-wrapper" style="display: flex">
+            <div
+              class="marquee-content"
+              style="
+                display: flex;
+                gap: 4rem;
+                animation: scroll 30s linear infinite;
+                padding: 0 2rem;
+              "
+            >
+              <img
+                src="img/1.webp"
+                alt="Client 1"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/2.webp"
+                alt="Client 2"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/3.webp"
+                alt="Client 3"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/4.svg"
+                alt="Client 4"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/5.png"
+                alt="Client 5"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/6.webp"
+                alt="Client 6"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/7.webp"
+                alt="Client 7"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/8.jpg"
+                alt="Client 8"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/9.webp"
+                alt="Client 9"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/10.avif"
+                alt="Client 10"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+            </div>
+            <!-- Duplicate for seamless loop -->
+            <div
+              class="marquee-content"
+              style="
+                display: flex;
+                gap: 4rem;
+                animation: scroll 30s linear infinite;
+                padding: 0 2rem;
+              "
+            >
+              <img
+                src="img/1.webp"
+                alt="Client 1"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/2.webp"
+                alt="Client 2"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/3.webp"
+                alt="Client 3"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/4.svg"
+                alt="Client 4"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/5.png"
+                alt="Client 5"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/6.webp"
+                alt="Client 6"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/7.webp"
+                alt="Client 7"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/8.jpg"
+                alt="Client 8"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/9.webp"
+                alt="Client 9"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+              <img
+                src="img/10.avif"
+                alt="Client 10"
+                style="
+                  height: 2.5rem;
+                  width: auto;
+                  object-fit: contain;
+                  opacity: 0.9;
+                  transition: opacity 0.3s ease;
+                "
+                onmouseover="this.style.opacity='1'"
+                onmouseout="this.style.opacity='0.9'"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Growth Formula Section with Modern Cards -->
+    <section style="padding: 4rem 2rem; background: #f8fafc">
+      <div style="max-width: 1280px; margin: 0 auto">
+        <div style="text-align: center; margin-bottom: 3rem">
+          <h2
+            style="
+              font-size: clamp(2rem, 3vw, 2.5rem);
+              font-weight: 700;
+              margin-bottom: 1rem;
+              background: linear-gradient(135deg, #3da69b, #3e4e59);
+              -webkit-background-clip: text;
+              -webkit-text-fill-color: transparent;
+            "
+          >
+            The Nexflow Growth Formula
+          </h2>
+        </div>
+
+        <div
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+          "
+        >
+          <!-- Paid Media Strategy Card -->
+          <div
+            style="
+              background: white;
+              padding: 1.5rem;
+              border-radius: 16px;
+              transition: all 0.3s ease;
+              border: 1px solid rgba(0, 0, 0, 0.05);
+              display: flex;
+              flex-direction: column;
+              gap: 1rem;
+            "
+            onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 20px rgba(0,0,0,0.1)'"
+            onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'"
+          >
+            <div
+              style="
+                background: rgba(61, 166, 155, 0.1);
+                width: 3rem;
+                height: 3rem;
+                border-radius: 12px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 2L2 7L12 12L22 7L12 2Z"
+                  stroke="#3da69b"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M2 17L12 22L22 17"
+                  stroke="#3da69b"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M2 12L12 17L22 12"
+                  stroke="#3da69b"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <div>
+              <h3
+                style="
+                  font-size: 1.25rem;
+                  font-weight: 600;
+                  margin-bottom: 0.5rem;
+                  color: #0f172a;
+                "
+              >
+                Paid Media Strategy
+              </h3>
+              <p style="color: #64748b; font-size: 0.875rem; line-height: 1.5">
+                Tailored campaigns for your ICPs and unique value proposition
+              </p>
+            </div>
+            <div style="display: flex; gap: 0.5rem; flex-wrap">
+              <span
+                style="
+                  background: rgba(61, 166, 155, 0.1);
+                  color: #3da69b;
+                  padding: 0.25rem 0.75rem;
+                  border-radius: 12px;
+                  font-size: 0.75rem;
+                "
+                >Google Ads</span
+              >
+              <span
+                style="
+                  background: rgba(61, 166, 155, 0.1);
+                  color: #3da69b;
+                  padding: 0.25rem 0.75rem;
+                  border-radius: 12px;
+                  font-size: 0.75rem;
+                "
+                >Meta Ads</span
+              >
+              <span
+                style="
+                  background: rgba(61, 166, 155, 0.1);
+                  color: #3da69b;
+                  padding: 0.25rem 0.75rem;
+                  border-radius: 12px;
+                  font-size: 0.75rem;
+                "
+                >LinkedIn</span
+              >
+            </div>
+          </div>
+
+          <!-- Advanced Targeting Card -->
+          <div
+            style="
+              background: linear-gradient(135deg, #3da69b, #3e4e59);
+              padding: 1.5rem;
+              border-radius: 16px;
+              color: white;
+              display: flex;
+              flex-direction: column;
+              gap: 1rem;
+            "
+            onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 20px rgba(0,0,0,0.1)'"
+            onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'"
+          >
+            <div
+              style="
+                background: rgba(255, 255, 255, 0.1);
+                width: 3rem;
+                height: 3rem;
+                border-radius: 12px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="3" stroke="white" stroke-width="2" />
+                <path
+                  d="M12 2V4M12 20V22M2 12H4M20 12H22M4.93 4.93L6.34 6.34M17.66 17.66L19.07 19.07M4.93 19.07L6.34 17.66M17.66 6.34L19.07 4.93"
+                  stroke="white"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <div>
+              <h3
+                style="
+                  font-size: 1.25rem;
+                  font-weight: 600;
+                  margin-bottom: 0.5rem;
+                "
+              >
+                Advanced Targeting
+              </h3>
+              <p style="font-size: 0.875rem; line-height: 1.5; opacity: 0.9">
+                Smart audience building using behavioral data and intent signals
+              </p>
+            </div>
+            <div
+              style="
+                background: rgba(255, 255, 255, 0.1);
+                padding: 0.75rem;
+                border-radius: 12px;
+              "
+            >
+              <div
+                style="
+                  display: flex;
+                  justify-content: space-between;
+                  margin-bottom: 0.5rem;
+                  font-size: 0.875rem;
+                "
+              >
+                <span>Conversion Rate</span>
+                <span>85%</span>
+              </div>
+              <div
+                style="
+                  width: 100%;
+                  height: 4px;
+                  background: rgba(255, 255, 255, 0.1);
+                  border-radius: 2px;
+                "
+              >
+                <div
+                  style="
+                    width: 85%;
+                    height: 100%;
+                    background: white;
+                    border-radius: 2px;
+                  "
+                ></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Creative Optimization Card -->
+          <div
+            style="
+              background: white;
+              padding: 1.5rem;
+              border-radius: 16px;
+              transition: all 0.3s ease;
+              border: 1px solid rgba(0, 0, 0, 0.05);
+              display: flex;
+              flex-direction: column;
+              gap: 1rem;
+            "
+            onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 20px rgba(0,0,0,0.1)'"
+            onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'"
+          >
+            <div
+              style="
+                background: rgba(61, 166, 155, 0.1);
+                width: 3rem;
+                height: 3rem;
+                border-radius: 12px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"
+                  stroke="#3da69b"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <div>
+              <h3
+                style="
+                  font-size: 1.25rem;
+                  font-weight: 600;
+                  margin-bottom: 0.5rem;
+                  color: #0f172a;
+                "
+              >
+                Creative Optimization
+              </h3>
+              <p style="color: #64748b; font-size: 0.875rem; line-height: 1.5">
+                Continuous A/B testing of hooks, messaging, and visuals
+              </p>
+            </div>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 0.5rem;
+              "
+            >
+              <div
+                style="
+                  background: #f8fafc;
+                  padding: 0.75rem;
+                  border-radius: 12px;
+                  text-align: center;
+                "
+              >
+                <div
+                  style="font-size: 1.25rem; font-weight: 600; color: #3da69b"
+                >
+                  +65%
+                </div>
+                <div style="font-size: 0.75rem; color: #64748b">CTR Boost</div>
+              </div>
+              <div
+                style="
+                  background: #f8fafc;
+                  padding: 0.75rem;
+                  border-radius: 12px;
+                  text-align: center;
+                "
+              >
+                <div
+                  style="font-size: 1.25rem; font-weight: 600; color: #3da69b"
+                >
+                  -35%
+                </div>
+                <div style="font-size: 0.75rem; color: #64748b">CPC</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- CRO Card -->
+          <div
+            style="
+              background: white;
+              padding: 1.5rem;
+              border-radius: 16px;
+              transition: all 0.3s ease;
+              border: 1px solid rgba(0, 0, 0, 0.05);
+              display: flex;
+              flex-direction: column;
+              gap: 1rem;
+            "
+            onmouseover="this.style.transform='translateY(-5px)'; this.style.boxShadow='0 10px 20px rgba(0,0,0,0.1)'"
+            onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none'"
+          >
+            <div
+              style="
+                background: rgba(61, 166, 155, 0.1);
+                width: 3rem;
+                height: 3rem;
+                border-radius: 12px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              "
+            >
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z"
+                  stroke="#3da69b"
+                  stroke-width="2"
+                />
+                <path
+                  d="M15 9L9 15M9 9L15 15"
+                  stroke="#3da69b"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <div>
+              <h3
+                style="
+                  font-size: 1.25rem;
+                  font-weight: 600;
+                  margin-bottom: 0.5rem;
+                  color: #0f172a;
+                "
+              >
+                Conversion Rate Optimization
+              </h3>
+              <p style="color: #64748b; font-size: 0.875rem; line-height: 1.5">
+                Turn traffic into customers through optimized funnels
+              </p>
+            </div>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 0.5rem;
+              "
+            >
+              <div
+                style="
+                  background: #f8fafc;
+                  padding: 0.75rem;
+                  border-radius: 12px;
+                  text-align: center;
+                "
+              >
+                <div
+                  style="font-size: 1.25rem; font-weight: 600; color: #3da69b"
+                >
+                  +45%
+                </div>
+                <div style="font-size: 0.75rem; color: #64748b">Conv. Rate</div>
+              </div>
+              <div
+                style="
+                  background: #f8fafc;
+                  padding: 0.75rem;
+                  border-radius: 12px;
+                  text-align: center;
+                "
+              >
+                <div
+                  style="font-size: 1.25rem; font-weight: 600; color: #3da69b"
+                >
+                  -28%
+                </div>
+                <div style="font-size: 0.75rem; color: #64748b">Cost/Lead</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Analytics & Reporting Section -->
+    <section
+      style="
+        padding: 4rem 2rem;
+        background: linear-gradient(
+          135deg,
+          rgba(61, 166, 155, 0.05),
+          rgba(62, 78, 89, 0.05)
+        );
+        position: relative;
+        overflow: hidden;
+      "
+    >
+      <div
+        style="
+          max-width: 1280px;
+          margin: 0 auto;
+          text-align: center;
+          margin-bottom: 3rem;
+        "
+      >
+        <h2
+          style="
+            font-size: clamp(2rem, 3vw, 2.5rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #3da69b, #3e4e59);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+          "
+        >
+          Analytics & Reporting
+        </h2>
+        <p
+          style="
+            font-size: clamp(1rem, 1.5vw, 1.125rem);
+            color: #64748b;
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            line-height: 1.7;
+          "
+        >
+          Real-time dashboards and cohort analysis to track your campaign
+          performance and ROI.
+        </p>
+
+        <!-- Analytics Tags -->
+        <div
+          class="analytics-tags"
+          style="
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 3rem;
+          "
+        >
+          <span
+            style="
+              background: rgba(61, 166, 155, 0.1);
+              color: #3da69b;
+              padding: 0.5rem 1rem;
+              border-radius: 12px;
+              font-size: 0.875rem;
+              font-weight: 500;
+              white-space: nowrap;
+            "
+            >Real-time Tracking</span
+          >
+          <span
+            style="
+              background: rgba(61, 166, 155, 0.1);
+              color: #3da69b;
+              padding: 0.5rem 1rem;
+              border-radius: 12px;
+              font-size: 0.875rem;
+              font-weight: 500;
+              white-space: nowrap;
+            "
+            >Custom Reports</span
+          >
+          <span
+            style="
+              background: rgba(61, 166, 155, 0.1);
+              color: #3da69b;
+              padding: 0.5rem 1rem;
+              border-radius: 12px;
+              font-size: 0.875rem;
+              font-weight: 500;
+              white-space: nowrap;
+            "
+            >ROI Analysis</span
+          >
+        </div>
+      </div>
+
+      <!-- Slider Container -->
+      <div
+        class="slider-container"
+        style="
+          height: 600px;
+          position: relative;
+          overflow: hidden;
+          background: rgba(255, 255, 255, 0.05);
+          border-radius: 24px;
+          box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1);
+          margin: 0 auto;
+          padding: 0;
+          width: 100%;
+          max-width: 1280px;
+        "
+      >
+        <!-- Slides -->
+        <div
+          class="slides"
+          style="
+            display: flex;
+            transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            height: 100%;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+          "
+        >
+          <!-- Slide template - repeat for all slides -->
+          <div
+            class="slide"
+            style="
+              width: 100%;
+              min-width: 100%;
+              height: 100%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding: 2rem;
+              margin: 0;
+              box-sizing: border-box;
+              flex-shrink: 0;
+            "
+          >
+            <img
+              src="img/11.png"
+              alt="Dashboard Image 1"
+              style="
+                max-width: 100%;
+                max-height: 100%;
+                width: auto;
+                height: auto;
+                object-fit: contain;
+                border-radius: 8px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+              "
+            />
+          </div>
+
+          <!-- Slide 2 -->
+          <div
+            class="slide"
+            style="
+              width: 100%;
+              min-width: 100%;
+              height: 100%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding: 2rem;
+              margin: 0;
+              box-sizing: border-box;
+              flex-shrink: 0;
+            "
+          >
+            <img
+              src="img/12.png"
+              alt="Dashboard Image 2"
+              style="
+                max-width: 100%;
+                max-height: 100%;
+                width: auto;
+                height: auto;
+                object-fit: contain;
+                border-radius: 8px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+              "
+            />
+          </div>
+
+          <!-- Slide 3 -->
+          <div
+            class="slide"
+            style="
+              width: 100%;
+              min-width: 100%;
+              height: 100%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding: 2rem;
+              margin: 0;
+              box-sizing: border-box;
+              flex-shrink: 0;
+            "
+          >
+            <img
+              src="img/13.png"
+              alt="Dashboard Image 3"
+              style="
+                max-width: 100%;
+                max-height: 100%;
+                width: auto;
+                height: auto;
+                object-fit: contain;
+                border-radius: 8px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+              "
+            />
+          </div>
+
+          <!-- Slide 4 -->
+          <div
+            class="slide"
+            style="
+              width: 100%;
+              min-width: 100%;
+              height: 100%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding: 2rem;
+              margin: 0;
+              box-sizing: border-box;
+              flex-shrink: 0;
+            "
+          >
+            <img
+              src="img/14.png"
+              alt="Dashboard Image 4"
+              style="
+                max-width: 100%;
+                max-height: 100%;
+                width: auto;
+                height: auto;
+                object-fit: contain;
+                border-radius: 8px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+              "
+            />
+          </div>
+
+          <!-- Slide 5 -->
+          <div
+            class="slide"
+            style="
+              width: 100%;
+              min-width: 100%;
+              height: 100%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding: 2rem;
+              margin: 0;
+              box-sizing: border-box;
+              flex-shrink: 0;
+            "
+          >
+            <img
+              src="img/15.png"
+              alt="Dashboard Image 5"
+              style="
+                max-width: 100%;
+                max-height: 100%;
+                width: auto;
+                height: auto;
+                object-fit: contain;
+                border-radius: 8px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+              "
+            />
+          </div>
+
+          <!-- Slide 6 -->
+          <div
+            class="slide"
+            style="
+              width: 100%;
+              min-width: 100%;
+              height: 100%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding: 2rem;
+              margin: 0;
+              box-sizing: border-box;
+              flex-shrink: 0;
+            "
+          >
+            <img
+              src="img/16.png"
+              alt="Dashboard Image 6"
+              style="
+                max-width: 100%;
+                max-height: 100%;
+                width: auto;
+                height: auto;
+                object-fit: contain;
+                border-radius: 8px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+              "
+            />
+          </div>
+
+          <!-- Slide 7 -->
+          <div
+            class="slide"
+            style="
+              width: 100%;
+              min-width: 100%;
+              height: 100%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding: 2rem;
+              margin: 0;
+              box-sizing: border-box;
+              flex-shrink: 0;
+            "
+          >
+            <img
+              src="img/17.png"
+              alt="Dashboard Image 7"
+              style="
+                max-width: 100%;
+                max-height: 100%;
+                width: auto;
+                height: auto;
+                object-fit: contain;
+                border-radius: 8px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+              "
+            />
+          </div>
+
+          <!-- Slide 8 -->
+          <div
+            class="slide"
+            style="
+              width: 100%;
+              min-width: 100%;
+              height: 100%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding: 2rem;
+              margin: 0;
+              box-sizing: border-box;
+              flex-shrink: 0;
+            "
+          >
+            <img
+              src="img/18.png"
+              alt="Dashboard Image 8"
+              style="
+                max-width: 100%;
+                max-height: 100%;
+                width: auto;
+                height: auto;
+                object-fit: contain;
+                border-radius: 8px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+              "
+            />
+          </div>
+
+          <!-- Slide 9 -->
+          <div
+            class="slide"
+            style="
+              width: 100%;
+              min-width: 100%;
+              height: 100%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding: 2rem;
+              margin: 0;
+              box-sizing: border-box;
+              flex-shrink: 0;
+            "
+          >
+            <img
+              src="img/19.png"
+              alt="Dashboard Image 9"
+              style="
+                max-width: 100%;
+                max-height: 100%;
+                width: auto;
+                height: auto;
+                object-fit: contain;
+                border-radius: 8px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+              "
+            />
+          </div>
+
+          <!-- Slide 10 -->
+          <div
+            class="slide"
+            style="
+              width: 100%;
+              min-width: 100%;
+              height: 100%;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              padding: 2rem;
+              margin: 0;
+              box-sizing: border-box;
+              flex-shrink: 0;
+            "
+          >
+            <img
+              src="img/20.png"
+              alt="Dashboard Image 10"
+              style="
+                max-width: 100%;
+                max-height: 100%;
+                width: auto;
+                height: auto;
+                object-fit: contain;
+                border-radius: 8px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+              "
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hidden Cost Section -->
+    <section
+      style="
+        padding: 4rem 2rem;
+        background: linear-gradient(
+          to right,
+          rgba(61, 166, 155, 0.03),
+          rgba(62, 78, 89, 0.03)
+        );
+        position: relative;
+        overflow: hidden;
+      "
+    >
+      <!-- Background Pattern -->
+      <div
+        style="
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          background-image: radial-gradient(
+              circle at 80% 20%,
+              rgba(61, 166, 155, 0.05) 0%,
+              transparent 50%
+            ),
+            radial-gradient(
+              circle at 20% 80%,
+              rgba(62, 78, 89, 0.05) 0%,
+              transparent 50%
+            );
+          opacity: 0.6;
+        "
+      ></div>
+
+      <div
+        style="
+          max-width: 1280px;
+          margin: 0 auto;
+          position: relative;
+          z-index: 1;
+        "
+      >
+        <div
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: clamp(2rem, 5vw, 4rem);
+            align-items: start;
+          "
+        >
+          <!-- Left Column -->
+          <div
+            style="
+              background: rgba(255, 255, 255, 0.7);
+              backdrop-filter: blur(10px);
+              -webkit-backdrop-filter: blur(10px);
+              padding: clamp(1.5rem, 4vw, 2.5rem);
+              border-radius: 24px;
+              box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+              border: 1px solid rgba(255, 255, 255, 0.1);
+              transition: transform 0.3s ease;
+            "
+            onmouseover="this.style.transform='translateY(-10px)'"
+            onmouseout="this.style.transform='translateY(0)'"
+          >
+            <h2
+              style="
+                font-size: clamp(2rem, 4vw, 2.5rem);
+                font-weight: 700;
+                margin-bottom: clamp(1.5rem, 3vw, 2rem);
+                background: linear-gradient(135deg, #3da69b, #3e4e59);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                line-height: 1.2;
+              "
+            >
+              The Hidden Cost of Wrong Moves
+            </h2>
+
+            <div
+              style="
+                background: linear-gradient(
+                  135deg,
+                  rgba(61, 166, 155, 0.1),
+                  rgba(62, 78, 89, 0.1)
+                );
+                padding: clamp(1.5rem, 3vw, 2rem);
+                border-radius: 16px;
+                margin-bottom: clamp(1.5rem, 3vw, 2rem);
+                border-left: 4px solid #3da69b;
+              "
+            >
+              <p
+                style="
+                  font-size: clamp(1.1rem, 2vw, 1.25rem);
+                  font-weight: 600;
+                  color: #0f172a;
+                  margin: 0;
+                "
+              >
+                "Running Ads Should Grow Your Business — Not Drain It"
+              </p>
+            </div>
+
+            <div
+              style="
+                display: flex;
+                flex-direction: column;
+                gap: clamp(1rem, 2vw, 1.5rem);
+              "
+            >
+              <p
+                style="
+                  font-size: clamp(1rem, 1.5vw, 1.125rem);
+                  color: #64748b;
+                  line-height: 1.7;
+                  margin: 0;
+                "
+              >
+                Running ads should be the fastest way to grow your business. But
+                too often, businesses find themselves watching their budgets
+                disappear with little to show for it.
+              </p>
+
+              <div
+                style="
+                  padding: clamp(1rem, 2vw, 1.5rem);
+                  background: linear-gradient(
+                    135deg,
+                    rgba(61, 166, 155, 0.05),
+                    rgba(62, 78, 89, 0.05)
+                  );
+                  border-radius: 12px;
+                "
+              >
+                <h3
+                  style="
+                    font-size: clamp(1.1rem, 1.5vw, 1.25rem);
+                    font-weight: 600;
+                    color: #0f172a;
+                    margin-bottom: 0.75rem;
+                  "
+                >
+                  The truth is:
+                </h3>
+                <p
+                  style="
+                    font-size: clamp(1rem, 1.5vw, 1.125rem);
+                    color: #64748b;
+                    line-height: 1.7;
+                    margin: 0;
+                  "
+                >
+                  Without a full-funnel growth strategy, paid marketing is just
+                  expensive noise.
+                </p>
+              </div>
+
+              <p
+                style="
+                  font-size: clamp(1rem, 1.5vw, 1.125rem);
+                  color: #64748b;
+                  line-height: 1.7;
+                  margin: 0;
+                "
+              >
+                Most agencies treat ads like a numbers game — they'll boost your
+                clicks without building the system that turns those clicks into
+                loyal customers.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column -->
+          <div
+            style="
+              background: linear-gradient(135deg, #3da69b, #3e4e59);
+              padding: clamp(2rem, 5vw, 3rem);
+              border-radius: 24px;
+              color: white;
+              position: relative;
+              overflow: hidden;
+              box-shadow: 0 25px 50px -12px rgba(61, 166, 155, 0.25);
+              transition: transform 0.3s ease;
+            "
+            onmouseover="this.style.transform='translateY(-10px)'"
+            onmouseout="this.style.transform='translateY(0)'"
+          >
+            <!-- Background Pattern -->
+            <div
+              style="
+                position: absolute;
+                top: 0;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background-image: radial-gradient(
+                    circle at 20% 150%,
+                    rgba(255, 255, 255, 0.1) 0%,
+                    transparent 50%
+                  ),
+                  radial-gradient(
+                    circle at 80% -50%,
+                    rgba(255, 255, 255, 0.15) 0%,
+                    transparent 50%
+                  );
+                opacity: 0.6;
+              "
+            ></div>
+
+            <div style="position: relative; z-index: 1">
+              <h3
+                style="
+                  font-size: clamp(1.5rem, 3vw, 1.75rem);
+                  font-weight: 700;
+                  margin-bottom: clamp(1.5rem, 3vw, 2rem);
+                  line-height: 1.3;
+                "
+              >
+                At Nexflow, we're not media buyers — we're growth architects.
+              </h3>
+
+              <div
+                style="
+                  background: rgba(255, 255, 255, 0.1);
+                  padding: clamp(1.5rem, 3vw, 2rem);
+                  border-radius: 16px;
+                  backdrop-filter: blur(10px);
+                  -webkit-backdrop-filter: blur(10px);
+                "
+              >
+                <p
+                  style="
+                    font-size: clamp(1rem, 1.5vw, 1.125rem);
+                    line-height: 1.7;
+                    opacity: 0.9;
+                    margin: 0;
+                  "
+                >
+                  Every campaign we build is designed to fit into your bigger
+                  revenue engine, combining targeting, creative, conversion
+                  optimization, and multi-platform insights into a seamless
+                  system.
+                </p>
+              </div>
+
+              <!-- Feature Cards -->
+              <div
+                style="
+                  display: grid;
+                  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+                  gap: 1rem;
+                  margin-top: clamp(1.5rem, 3vw, 2rem);
+                "
+              >
+                <div
+                  style="
+                    background: rgba(255, 255, 255, 0.1);
+                    padding: 1rem;
+                    border-radius: 12px;
+                    text-align: center;
+                  "
+                >
+                  <div
+                    style="
+                      font-size: clamp(1.5rem, 4vw, 2rem);
+                      font-weight: 700;
+                      margin-bottom: 0.5rem;
+                    "
+                  >
+                    45%
+                  </div>
+                  <div style="font-size: 0.875rem; opacity: 0.9">
+                    Average ROI Increase
+                  </div>
+                </div>
+                <div
+                  style="
+                    background: rgba(255, 255, 255, 0.1);
+                    padding: 1rem;
+                    border-radius: 12px;
+                    text-align: center;
+                  "
+                >
+                  <div
+                    style="
+                      font-size: clamp(1.5rem, 4vw, 2rem);
+                      font-weight: 700;
+                      margin-bottom: 0.5rem;
+                    "
+                  >
+                    2x
+                  </div>
+                  <div style="font-size: 0.875rem; opacity: 0.9">
+                    Conversion Rate
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Path to Growth Section with Modern Steps -->
+    <section
+      style="
+        padding: 6rem 2rem;
+        background: linear-gradient(135deg, #3da69b, #3e4e59);
+        color: white;
+        position: relative;
+        overflow: hidden;
+      "
+    >
+      <div
+        style="
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          background-image: radial-gradient(
+              circle at 20% 150%,
+              rgba(255, 255, 255, 0.1) 0%,
+              transparent 50%
+            ),
+            radial-gradient(
+              circle at 80% -50%,
+              rgba(255, 255, 255, 0.15) 0%,
+              transparent 50%
+            );
+        "
+      ></div>
+
+      <div
+        style="
+          max-width: 1280px;
+          margin: 0 auto;
+          position: relative;
+          z-index: 1;
+        "
+      >
+        <h2
+          style="
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 4rem;
+          "
+        >
+          Your Path to Predictable Growth Starts Here
+        </h2>
+
+        <div
+          style="
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+          "
+        >
+          <!-- Step 1 -->
+          <div
+            style="
+              background: rgba(255, 255, 255, 0.1);
+              backdrop-filter: blur(10px);
+              -webkit-backdrop-filter: blur(10px);
+              padding: 2.5rem;
+              border-radius: 24px;
+              border: 1px solid rgba(255, 255, 255, 0.1);
+              transition: all 0.3s ease;
+              position: relative;
+              overflow: hidden;
+            "
+            onmouseover="this.style.transform='translateY(-10px)'; this.querySelector('.step-number').style.transform='scale(1.1)'"
+            onmouseout="this.style.transform='translateY(0)'; this.querySelector('.step-number').style.transform='scale(1)'"
+          >
+            <div
+              class="step-number"
+              style="
+                width: 4rem;
+                height: 4rem;
+                background: linear-gradient(
+                  135deg,
+                  rgba(255, 255, 255, 0.2),
+                  rgba(255, 255, 255, 0.1)
+                );
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: 700;
+                font-size: 1.5rem;
+                color: white;
+                margin-bottom: 1.5rem;
+                position: relative;
+                transition: all 0.3s ease;
+                border: 2px solid rgba(255, 255, 255, 0.2);
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+              "
+            >
+              01
+            </div>
+            <h3
+              style="font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem"
+            >
+              Free Growth Audit
+            </h3>
+            <p style="font-size: 1.125rem; opacity: 0.9; line-height: 1.6">
+              Uncover hidden opportunities in your current marketing strategy.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div
+            style="
+              background: rgba(255, 255, 255, 0.1);
+              backdrop-filter: blur(10px);
+              -webkit-backdrop-filter: blur(10px);
+              padding: 2.5rem;
+              border-radius: 24px;
+              border: 1px solid rgba(255, 255, 255, 0.1);
+              transition: all 0.3s ease;
+              position: relative;
+              overflow: hidden;
+            "
+            onmouseover="this.style.transform='translateY(-10px)'; this.querySelector('.step-number').style.transform='scale(1.1)'"
+            onmouseout="this.style.transform='translateY(0)'; this.querySelector('.step-number').style.transform='scale(1)'"
+          >
+            <div
+              class="step-number"
+              style="
+                width: 4rem;
+                height: 4rem;
+                background: linear-gradient(
+                  135deg,
+                  rgba(255, 255, 255, 0.2),
+                  rgba(255, 255, 255, 0.1)
+                );
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: 700;
+                font-size: 1.5rem;
+                color: white;
+                margin-bottom: 1.5rem;
+                position: relative;
+                transition: all 0.3s ease;
+                border: 2px solid rgba(255, 255, 255, 0.2);
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+              "
+            >
+              02
+            </div>
+            <h3
+              style="font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem"
+            >
+              Custom Strategy Blueprint
+            </h3>
+            <p style="font-size: 1.125rem; opacity: 0.9; line-height: 1.6">
+              Tailored roadmap aligned with your business objectives.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div
+            style="
+              background: rgba(255, 255, 255, 0.1);
+              backdrop-filter: blur(10px);
+              -webkit-backdrop-filter: blur(10px);
+              padding: 2.5rem;
+              border-radius: 24px;
+              border: 1px solid rgba(255, 255, 255, 0.1);
+              transition: all 0.3s ease;
+              position: relative;
+              overflow: hidden;
+            "
+            onmouseover="this.style.transform='translateY(-10px)'; this.querySelector('.step-number').style.transform='scale(1.1)'"
+            onmouseout="this.style.transform='translateY(0)'; this.querySelector('.step-number').style.transform='scale(1)'"
+          >
+            <div
+              class="step-number"
+              style="
+                width: 4rem;
+                height: 4rem;
+                background: linear-gradient(
+                  135deg,
+                  rgba(255, 255, 255, 0.2),
+                  rgba(255, 255, 255, 0.1)
+                );
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: 700;
+                font-size: 1.5rem;
+                color: white;
+                margin-bottom: 1.5rem;
+                position: relative;
+                transition: all 0.3s ease;
+                border: 2px solid rgba(255, 255, 255, 0.2);
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+              "
+            >
+              03
+            </div>
+            <h3
+              style="font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem"
+            >
+              Campaign Launch
+            </h3>
+            <p style="font-size: 1.125rem; opacity: 0.9; line-height: 1.6">
+              Strategic deployment across optimal channels for maximum impact.
+            </p>
+          </div>
+
+          <!-- Step 4 -->
+          <div
+            style="
+              background: rgba(255, 255, 255, 0.1);
+              backdrop-filter: blur(10px);
+              -webkit-backdrop-filter: blur(10px);
+              padding: 2.5rem;
+              border-radius: 24px;
+              border: 1px solid rgba(255, 255, 255, 0.1);
+              transition: all 0.3s ease;
+              position: relative;
+              overflow: hidden;
+            "
+            onmouseover="this.style.transform='translateY(-10px)'; this.querySelector('.step-number').style.transform='scale(1.1)'"
+            onmouseout="this.style.transform='translateY(0)'; this.querySelector('.step-number').style.transform='scale(1)'"
+          >
+            <div
+              class="step-number"
+              style="
+                width: 4rem;
+                height: 4rem;
+                background: linear-gradient(
+                  135deg,
+                  rgba(255, 255, 255, 0.2),
+                  rgba(255, 255, 255, 0.1)
+                );
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-weight: 700;
+                font-size: 1.5rem;
+                color: white;
+                margin-bottom: 1.5rem;
+                position: relative;
+                transition: all 0.3s ease;
+                border: 2px solid rgba(255, 255, 255, 0.2);
+                box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+              "
+            >
+              04
+            </div>
+            <h3
+              style="font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem"
+            >
+              Scale and Optimize
+            </h3>
+            <p style="font-size: 1.125rem; opacity: 0.9; line-height: 1.6">
+              Continuous refinement for exponential growth and ROI.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modern Footer with Gradient -->
+    <footer
+      style="
+        background: linear-gradient(135deg, #0f172a, #1e293b);
+        color: white;
+        position: relative;
+        overflow: hidden;
+      "
+    >
+      <div
+        style="
+          max-width: 1280px;
+          margin: 0 auto;
+          padding: 0.5rem 2rem;
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 0.5rem;
+        "
+      >
+        <img src="img/logo.png" alt="Nexflow Logo" style="height: 2.5rem" />
+        <p style="color: #94a3b8">&copy; 2024 Nexflow. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <style>
+      /* Modern CSS Reset */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      /* Modern CSS Variables */
+      :root {
+        --primary: #3da69b;
+        --secondary: #3e4e59;
+        --dark: #0f172a;
+        --light: #f8fafc;
+        --text: #64748b;
+      }
+
+      /* Smooth Scrolling */
+      @media (prefers-reduced-motion: no-preference) {
+        html {
+          scroll-behavior: smooth;
+        }
+      }
+
+      /* Modern Hover Effects */
+      .hover-lift {
+        transition: transform 0.3s ease;
+      }
+
+      .hover-lift:hover {
+        transform: translateY(-10px);
+      }
+
+      /* Modern Input Styles */
+      input:focus {
+        outline: none;
+        border-color: var(--primary);
+        box-shadow: 0 0 0 3px rgba(61, 166, 155, 0.1);
+      }
+
+      /* Modern Button Styles */
+      button {
+        transition: all 0.3s ease;
+      }
+
+      button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(61, 166, 155, 0.2);
+      }
+
+      /* Marquee Animation */
+      @keyframes scroll {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-100%);
+        }
+      }
+
+      .marquee-content {
+        animation: scroll 30s linear infinite;
+      }
+
+      .marquee-content:hover {
+        animation-play-state: paused;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 768px) {
+        html {
+          font-size: 14px;
+        }
+      }
+
+      /* Responsive Hero Section */
+      @media (max-width: 1024px) {
+        .hero-container {
+          grid-template-columns: 1fr 1fr !important;
+          gap: 2rem !important;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .hero-container {
+          grid-template-columns: 1fr !important;
+          gap: 3rem !important;
+        }
+
+        .hero-content {
+          text-align: center;
+        }
+
+        .hero-badges {
+          justify-content: center;
+        }
+
+        .form-row {
+          grid-template-columns: 1fr !important;
+        }
+      }
+
+      @media (max-width: 480px) {
+        section {
+          padding: 6rem 1rem 2rem !important;
+        }
+
+        .hero-form {
+          padding: 1.5rem !important;
+        }
+
+        .hero-badges {
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .hero-badges > div {
+          width: 80% !important;
+        }
+      }
+
+      /* Existing styles */
+
+      /* Responsive Styles for Analytics & Reporting Section */
+      @media (max-width: 768px) {
+        /* Section padding adjustment */
+        section {
+          padding: 3rem 1rem;
+        }
+
+        /* Analytics title and description */
+        h2 {
+          font-size: clamp(1.75rem, 4vw, 2rem) !important;
+        }
+
+        p {
+          font-size: clamp(0.875rem, 2vw, 1rem) !important;
+        }
+
+        /* Analytics tags */
+        .analytics-tags {
+          flex-direction: column;
+          gap: 0.75rem;
+        }
+
+        /* Slider container height adjustment */
+        .slider-container {
+          height: 500px !important;
+          margin: 0 -1rem;
+          border-radius: 0 !important;
+        }
+
+        /* Navigation buttons */
+        .slider-container button {
+          width: 40px !important;
+          height: 40px !important;
+        }
+
+        .slider-container button svg {
+          width: 20px !important;
+          height: 20px !important;
+        }
+
+        /* Handle overlays */
+        .slider-container .handle-overlay {
+          width: 50px !important;
+        }
+
+        /* Dots navigation */
+        .dots-nav {
+          bottom: 10px !important;
+          padding: 8px !important;
+        }
+
+        .dot {
+          width: 8px !important;
+          height: 8px !important;
+        }
+      }
+
+      /* Small mobile devices */
+      @media (max-width: 480px) {
+        /* Section padding */
+        section {
+          padding: 2rem 0.75rem;
+        }
+
+        /* Slider container */
+        .slider-container {
+          height: 400px !important;
+        }
+
+        /* Navigation buttons */
+        .slider-container button {
+          width: 36px !important;
+          height: 36px !important;
+          transform: translateY(-50%) scale(0.9) !important;
+        }
+
+        /* Dots navigation */
+        .dots-nav {
+          gap: 6px !important;
+        }
+
+        .dot {
+          width: 6px !important;
+          height: 6px !important;
+        }
+      }
+
+      /* Landscape mode */
+      @media (max-height: 500px) and (orientation: landscape) {
+        .slider-container {
+          height: 300px !important;
+        }
+      }
+    </style>
+  </body>
+</html>
